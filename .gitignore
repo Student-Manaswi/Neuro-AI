@@ -1,0 +1,26 @@
+# --- Python & Django ---
+**/__pycache__/
+*.py[cod]
+*$py.class
+Backend/db.sqlite3
+Backend/venv/
+
+# --- AI Models & Large Data ---
+# This ignores the specific files you mentioned
+Backend/core/ai_models/biological_brain.pkl
+Backend/core/ai_models/chemical_birdseye.json
+
+# This is a safety net: ignores ANY model files in that folder
+Backend/core/ai_models/*.pkl
+Backend/core/ai_models/*.json
+
+# --- Media & Uploads ---
+# Ignores all those .nii.gz files in your status list
+Backend/media/uploads/
+
+# --- Frontend & Tooling ---
+Frontend/node_modules/
+Frontend/.next/
+Frontend/dist/
+.DS_Store
+*.local
